@@ -28,3 +28,20 @@ La implementación inicial usaba ChromaDB + sentence-transformers para embedding
 | RF-04| Interfaz usable | UI web embebida en FastAPI, accesible desde cualquier navegador sin instalación|
 | RF-05| Handoff documentado | README con instrucciones de setup, actualización de documentos y credenciales |
 
+## Variables de entorno
+
+| Variable | Descripción| Dónde obtenerla |
+|------|-----|----|
+| GROQ_API_KEY | API key de Groq | console.groq.com |
+
+## Cómo correr localmente
+
+**1. Clonar el repositorio:**
+
+git clone https://github.com/julianMartinezzz/30x-onboarding-agent.git
+
+cd 30x-onboarding-agent
+
+
+
+
