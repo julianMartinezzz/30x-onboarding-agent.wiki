@@ -17,3 +17,17 @@ La implementación inicial usaba ChromaDB + sentence-transformers para embedding
 | Carga de documentos | LangChain + PyPDF | Extracción limpia de PDFs |
 | Memoria de conversación | LangChain RunnableWithMessageHistory | Mantiene contexto por sesión |
 | Deploy | Render | Deploy automático desde GitHub |
+
+## Estructura del proyecto
+
+30x-onboarding-agent/
+├── docs/                          # Documentos de onboarding (fuente de verdad)
+│   ├── 30X_Doc1_Organizacion.pdf
+│   ├── 30X_Doc2_Programas_Operacion.pdf
+│   └── 30X_Doc3_Equipo_Herramientas.pdf
+├── main.py                        # FastAPI app + interfaz web
+├── agent.py                       # Lógica del agente y carga de documentos
+├── requirements.txt               # Dependencias Python
+├── render.yaml                    # Configuración de deploy en Render
+├── .env                           # Variables de entorno (no commitear)
+└── .gitignore
