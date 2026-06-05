@@ -5,6 +5,5 @@ El sistema usa un enfoque de contexto completo: los documentos PDF se cargan en 
 
 Usuario → FastAPI → LangChain Chain → Groq LLM → Respuesta
 
-                         ↑
-                  Documentos PDF
-                  (cargados en contexto)
+Por qué este enfoque y no RAG:
+La implementación inicial usaba ChromaDB + sentence-transformers para embeddings vectoriales. Al deployar en Render free tier (512MB RAM), el modelo de embeddings consumía ~500MB solo al cargar, causando out of memory. El enfoque de contexto completo resuelve esto sin sacrificar calidad de respuesta dado el tamaño reducido de los documentos.
