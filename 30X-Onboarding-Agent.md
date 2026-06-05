@@ -4,6 +4,7 @@ Agente conversacional de onboarding para nuevos miembros del equipo 30X. Respond
 El sistema usa un enfoque de contexto completo: los documentos PDF se cargan en memoria al arrancar el servidor y se inyectan directamente en el prompt del modelo. Esto elimina la necesidad de una base de datos vectorial y reduce el consumo de memoria significativamente.
 
 Usuario → FastAPI → LangChain Chain → Groq LLM → Respuesta
+
                          ↑
                   Documentos PDF
                   (cargados en contexto)
