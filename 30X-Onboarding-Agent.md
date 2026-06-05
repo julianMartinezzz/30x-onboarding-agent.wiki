@@ -7,3 +7,13 @@ Usuario → FastAPI → LangChain Chain → Groq LLM → Respuesta
 
 **Por qué este enfoque y no RAG:**
 La implementación inicial usaba ChromaDB + sentence-transformers para embeddings vectoriales. Al deployar en Render free tier (512MB RAM), el modelo de embeddings consumía ~500MB solo al cargar, causando out of memory. El enfoque de contexto completo resuelve esto sin sacrificar calidad de respuesta dado el tamaño reducido de los documentos.
+
+## Stack tecnológico
+
+| Componente| Tecnología| Razón|
+|------|-----|----|
+| Backend | FastAPI | Liviano, rápido, ideal para APIs |
+| LLM|Groq — llama-3.3-70b-versatile | Gratuito, baja latencia, contexto largo|
+| Carga de documentos | LangChain + PyPDF | Extracción limpia de PDFs |
+| Memoria de conversación | LangChain RunnableWithMessageHistory | Mantiene contexto por sesión |
+| Deploy | Render | Deploy automático desde GitHub |
