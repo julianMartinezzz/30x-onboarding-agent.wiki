@@ -1,5 +1,11 @@
 ## Descripción general
 Agente conversacional de onboarding para nuevos miembros del equipo 30X. Responde preguntas sobre la organización basándose exclusivamente en los documentos internos provistos. Elimina la necesidad de llamadas ad hoc de 1-2 horas por persona nueva, garantizando respuestas consistentes y disponibles en cualquier momento.
+
+## Deploy
+
+https://three0x-onboarding-agent.onrender.com/
+
+
 ## Arquitectura
 El sistema usa un enfoque de contexto completo: los documentos PDF se cargan en memoria al arrancar el servidor y se inyectan directamente en el prompt del modelo. Esto elimina la necesidad de una base de datos vectorial y reduce el consumo de memoria significativamente.
 
